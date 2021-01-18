@@ -1,9 +1,9 @@
 
-舒静优选借条技术支持.  火币联盟-行情走势资讯平台技术支持
+ELITE GREEN TECHNOLOGIES LIMITED
 
-联系电话：+8618646550903
+phone：+8618646550903
 
-联系邮箱：jizhangxiaojinh@126.com
+e-mail：jizhangxiaojinh@126.com
 
 用户注册及使用APP隐私协议
 
